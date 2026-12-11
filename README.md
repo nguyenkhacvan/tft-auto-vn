@@ -120,8 +120,9 @@ tft-auto-vn/
 │   ├── set19_trait_name_map.json       47 tộc/hệ Trung → Anh
 │   ├── set19_item_name_map.json        147 đồ + 55 công thức ghép
 │   ├── augment_name_map.json           337 lõi Trung → Anh + mô tả
-│   ├── build_map.py / rebuild_item_map.py / build_augment_map.py
-│   └── test_*.py                  Bản mirror Python để test logic (không cần game)
+├── tests/                         Bản mirror Python để test logic (không cần game)
+│   ├── test_executor.py / test_gamestate.py / test_roundloop.py / test_augment.py
+│   └── README_*.md, RESEARCH_LOOP.md   Tài liệu kỹ thuật từng mảnh
 └── docs/
     ├── HUONG-DAN-BUILD.md         Hướng dẫn build đầy đủ trên PC
     ├── HUONG-DAN-SU-DUNG.md       Hướng dẫn sử dụng + hiệu chỉnh tọa độ
