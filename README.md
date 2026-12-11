@@ -127,6 +127,7 @@ tft-auto-vn/
     ├── HUONG-DAN-BUILD.md         Hướng dẫn build đầy đủ trên PC
     ├── HUONG-DAN-SU-DUNG.md       Hướng dẫn sử dụng + hiệu chỉnh tọa độ
     └── TINH-NANG.md               Danh sách tính năng + trạng thái kiểm chứng
+    └── PHAT-TRIEN-THEM.md         Thiếu sót & hướng phát triển thêm (roadmap)
 ```
 
 ## Yêu cầu hệ thống
@@ -210,7 +211,8 @@ Chi tiết đầy đủ trong `docs/HUONG-DAN-BUILD.md` và
 ## Giới hạn đã biết
 
 Đọc kỹ trước khi kỳ vọng bot chơi hay. Đây là đánh giá trung thực sau khi
-test ngày 11/12/2026 (xem `docs/TINH-NANG.md`):
+test ngày 11/12/2026 (xem `docs/TINH-NANG.md`). Hướng khắc phục từng
+mục, xếp theo ưu tiên: xem [`docs/PHAT-TRIEN-THEM.md`](docs/PHAT-TRIEN-THEM.md).
 
 - **Model nhỏ (Qwen3-0.6B).** Điểm tác giả công bố (greedy decoding):
   round plan 0,888; mua F1 0,97; bán 1,00; vào sân 0,95; ra sân 0,94;
