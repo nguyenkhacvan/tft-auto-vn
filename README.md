@@ -96,6 +96,7 @@ chỉ chọn 1 lần; sang ván mới (về 1-1) thì reset.
 ```
 tft-auto-vn/
 ├── README.md                      Tài liệu này
+├── AGENTS.md                      Hướng dẫn cho agent phát triển/sửa tiếp repo này
 ├── LICENSE                        GPL-3.0
 ├── SourceCode/
 │   └── JinChanChanTool/           Mã nguồn tool (WinForms, .NET 8)
