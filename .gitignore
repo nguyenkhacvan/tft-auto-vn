@@ -1,0 +1,26 @@
+# Build outputs
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Runtime / debug
+TFT/GameStateDebug/
+TFT/loop_state.json
+TFT/loop_result.json
+TFT/loop_plan.json
+TFT/loop_augments.json
+TFT/loop_augment_result.json
+TFT/executor_positions.json
+
+# Model (lấy riêng qua Git LFS, không đưa vào repo)
+*.gguf
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+Thumbs.db
+.DS_Store
